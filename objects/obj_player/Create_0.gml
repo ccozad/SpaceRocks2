@@ -1,0 +1,1 @@
+powerup = 0; // No power-up
